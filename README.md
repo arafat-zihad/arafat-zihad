@@ -1,10 +1,8 @@
 # `~$ whoami`
 
-CSE @ Metropolitan University.
+CSE `@Metropolitan University.`
 
-Interested in AI driven software engineering, backend systems, and cloud.
-
-Building [Poysha.bd](#) and exploring the intersection of software, infrastructure, and system design.
+Building `Poysha.bd` and exploring the intersection of software, infrastructure, and system design.
 
 ## Stack
 
@@ -18,7 +16,7 @@ Building [Poysha.bd](#) and exploring the intersection of software, infrastructu
 
 ## Reach me
 
-Want to get in touch? Email me at xihaaad@gmail.com [xihaaad@gmail.com](#)
+Want to get in touch? Email me at `xihaaad@gmail.com`
 
 
 ## `$ exit`
