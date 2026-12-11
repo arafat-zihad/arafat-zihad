@@ -8,7 +8,7 @@ Building `Poysha.bd` and exploring the intersection of software, infrastructure,
 
 ![Python](https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-181818?style=for-the-badge&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/C-181818?style=for-the-badge&logo=c&logoColor=white)
+![C](https://img.shields.io/static/v1?label=&message=C&color=181818&style=for-the-badge&logo=c&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-181818?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-181818?style=for-the-badge&logo=docker&logoColor=white)
